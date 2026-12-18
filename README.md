@@ -54,5 +54,13 @@ python app.py
 ```
 
 
+---
+
+## Web App Screenshot
+
+![web-ss-1.png](assets/s1.png)
+![web-ss-2.png](assets/s2.png)
+![web-ss-3.png](assets/s3.png)
+
 
 
